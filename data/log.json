@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:20:10" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.45",
+    "username": "sophia",
+    "password": "123456",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:20:25" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.45",
+    "username": "sophia",
+    "password": "password",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:20:40" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.45",
+    "username": "sophia",
+    "password": "qwerty",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:21:05" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.60",
+    "username": "joao_paulo",
+    "password": "123456",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:21:20" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.60",
+    "username": "joao_paulo",
+    "password": "admin",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:21:35" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.60",
+    "username": "joao_paulo",
+    "password": "lorem",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:22:00" },
+    "event": "site/login.php",
+    "src_ip": "10.0.1.15",
+    "username": "rael",
+    "password": "12345",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:22:15" },
+    "event": "site/login.php",
+    "src_ip": "10.0.1.15",
+    "username": "rael",
+    "password": "abc123",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:22:30" },
+    "event": "site/login.php",
+    "src_ip": "10.0.1.15",
+    "username": "rael",
+    "password": "ipsum",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:23:10" },
+    "event": "site/login.php",
+    "src_ip": "10.0.1.15",
+    "username": "rael",
+    "password": "rael@2025",
+    "status": 200
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:23:45" },
+    "event": "site/login.php",
+    "src_ip": "172.16.5.99",
+    "username": "gilson",
+    "password": "labepi",
+    "status": 200
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:23:45" },
+    "event": "site/login.php",
+    "src_ip": "172.16.5.99",
+    "username": "gilson",
+    "password": "labepi",
+    "status": 200
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:23:45" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.80",
+    "username": "samanta",
+    "password": "satc",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:23:45" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.95",
+    "username": "orochi",
+    "password": "orochi",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:24:10" },
+    "event": "site/login.php",
+    "src_ip": "10.0.1.15",
+    "username": "rael",
+    "password": "12345",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:24:25" },
+    "event": "site/login.php",
+    "src_ip": "172.16.10.10",
+    "username": "admin",
+    "password": "admin123",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:24:40" },
+    "event": "site/login.php",
+    "src_ip": "172.16.10.10",
+    "username": "admin",
+    "password": "super_secret",
+    "status": 200
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:24:55" },
+    "event": "site/login.php",
+    "src_ip": "192.168.0.45",
+    "username": "sophia",
+    "password": "sophia_ok",
+    "status": 200
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:25:05" },
+    "event": "site/login.php",
+    "src_ip": "203.0.113.12",
+    "username": "bruteforce_user",
+    "password": "a",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:25:06" },
+    "event": "site/login.php",
+    "src_ip": "203.0.113.12",
+    "username": "bruteforce_user",
+    "password": "b",
+    "status": 401
+  },
+  {
+    "timestamp": { "date": "03-12-2025", "hour": "08:25:07" },
+    "event": "site/login.php",
+    "src_ip": "203.0.113.12",
+    "username": "bruteforce_user",
+    "password": "c",
+    "status": 401
+  }
+]
